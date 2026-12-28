@@ -49,9 +49,10 @@ uvx 'voip[cli]' sip sip:USER:PASSWORD@SIP_SERVER transcribe --dial sip:target@ex
 
 Common options:
 
-- `--stt-model`: Whisper model size (default: the smallest model). Larger
-    models are more accurate but slower. Common values: the smallest model,
-    `base`, `small`, `medium`.
+- `--stt-model`: Whisper model size. The CLI defaults to the smallest Whisper
+    model. Larger models are more accurate but slower. Common values: `base`,
+    `small`, `medium`. Run the command with `--help` to see the default model
+    name.
 - `--dial TARGET`: dial a target instead of waiting for an inbound call.
 - `--stun-server HOST[:PORT]`: STUN server for RTP NAT traversal
     (default `stun.cloudflare.com:3478`).
