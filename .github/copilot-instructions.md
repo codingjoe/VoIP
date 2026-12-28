@@ -16,7 +16,7 @@ All transformers must be documented in the /docs folder.
 
 We avoid private functions and variables.
 We use type annotations.
-We use dataclasses where adequate.
+We use dataclasses where they fit.
 You MUST reason about performance and memory usage.
 
 Avoid overly complex functions. Break them into smaller functions if necessary.
@@ -30,7 +30,7 @@ Docstrings should be written in present tense and imperative mood.
 They must start with a capital letter and end with a period.
 Docstrings must describe the external behavior of the function, class, or method.
 Docstrings should avoid redundant phrases like "This function" or "This method".
-Class docstrings must not repeat the class name or start with a verb since they don't do anything themselves.
+Class docstrings must not repeat the class name or start with a verb since they describe the class rather than an action.
 Avoid code comments unless they describe the behavior of 3rd-party code or complex algorithms.
 Avoid loops in favor of recursive functions or generator functions.
 Avoid functions or other code inside functions.

@@ -59,4 +59,4 @@ server connects to your SIP carrier automatically when Claude Code starts it.
 1. The tool dials the target, drives the conversation, and returns the full
     transcript with `Caller:` / `Agent:` prefixes once the remote party hangs up.
 1. Summarise or relay the returned transcript to the user. If the tool returns
-    an error (for example, the number was unreachable), relay the error clearly.
+    an error (for example, the number was unreachable), explain the error to the user.

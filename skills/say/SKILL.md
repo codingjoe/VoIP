@@ -1,6 +1,6 @@
 ---
 name: say
-description: Call a phone number and speak a one-way message, then hang up. Use when the user asks to call someone, deliver a voice message, announce something by phone, or send a spoken notification to a phone number. Also triggers on "phone someone", "call and tell", "read this over the phone".
+description: Call a phone number and speak a one-way message, then hang up. Use when the user asks to call someone, deliver a voice message, make an announcement by phone, or send a spoken notification to a phone number. Also triggers on "phone someone", "call and tell", "read this over the phone".
 when_to_use: "The user wants to deliver a spoken message to a phone number without holding a conversation. One-way delivery: the message is spoken and the call ends automatically."
 argument-hint: "<target> <message>"
 arguments: target message
@@ -46,4 +46,4 @@ server connects to your SIP carrier automatically when Claude Code starts it.
 1. The tool dials the target, synthesises the prompt as speech, and hangs up
     automatically once delivery completes.
 1. Report to the user whether the message was delivered. If the tool returns an
-    error (for example, the number was unreachable), relay the error clearly.
+    error (for example, the number was unreachable), explain the error to the user.

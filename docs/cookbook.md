@@ -1,6 +1,6 @@
 # Cookbook
 
-To build anything we need to understand two fundamental concepts: **[Dialogs][voip.sip.Dialog] and [Sessions](sessions.md).**
+To build with this library we need to understand two fundamental concepts: **[Dialogs][voip.sip.Dialog] and [Sessions](sessions.md).**
 
 Dial, accept, reject, hold, transfer, etc. are part of a **dialog** between you and the remote party.
 
@@ -215,7 +215,7 @@ session = SIP(
 ## Hanging Up a Call
 
 Every [Session][voip.rtp.Session] subclass exposes a
-[hang_up][voip.rtp.Session.hang_up] coroutine that sends a proper SIP BYE
+[hang_up][voip.rtp.Session.hang_up] coroutine that sends a standard SIP BYE
 request (RFC 3261 §15) by delegating to
 [Dialog.bye][voip.sip.Dialog.bye]. It deregisters the RTP
 handler and awaits the 200 OK acknowledgment before returning.
